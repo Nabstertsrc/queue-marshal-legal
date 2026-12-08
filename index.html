@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Queue Marshal — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; background: #F0F2F5; color: #1C1E21;
+           font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+    .card { background: #fff; border-radius: 16px; padding: 32px;
+            box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+    h1 { margin: 0 0 4px; font-size: 28px; }
+    .muted { color: #65676B; margin: 0 0 24px; font-size: 14px; }
+    h2 { font-size: 19px; margin: 28px 0 8px; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14px; }
+    th, td { border: 1px solid #E4E6EB; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #F7F8FA; }
+    code { background: #F0F2F5; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+    a { color: #1877F2; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Queue Marshal — Privacy Policy</h1>
+    <p class="muted">Last updated: 8 December 2026</p>
+
+    <p>Queue Marshal ("we", "the app") helps people post and complete real-world queueing
+    errands in South Africa. This policy explains what we collect, why, and how it is protected.</p>
+
+    <h2>What we collect</h2>
+    <table>
+      <tr><th>Data</th><th>Why</th><th>Where it is stored</th></tr>
+      <tr><td>Name, surname, email, phone</td><td>account, contact between requester and marshal</td><td>Firebase (Google Cloud)</td></tr>
+      <tr><td>ID number</td><td>marshal identity verification</td><td>Firebase, owner-only rules</td></tr>
+      <tr><td>Location</td><td>show nearby tasks, share task location</td><td>device + Firebase</td></tr>
+      <tr><td>Task photos</td><td>task evidence</td><td>Firebase Storage</td></tr>
+      <tr><td>Banking details</td><td>paying marshals</td><td>Firebase, owner-only rules</td></tr>
+      <tr><td>Payment reference and amount</td><td>reconciling Yoco payments</td><td>Yoco + Firebase</td></tr>
+    </table>
+
+    <p>We do <strong>not</strong> collect or store card numbers. Card payments are processed by
+    Yoco's hosted checkout page; the app only receives a payment reference.</p>
+
+    <h2>How we use it</h2>
+    <ul>
+      <li>to create and display tasks, match requesters and marshals, and enable chat</li>
+      <li>to take payment for a task and pay the marshal for completed work</li>
+      <li>to prevent fraud and abuse, and to meet legal obligations</li>
+    </ul>
+    <p>We do not sell personal data and we do not use it for advertising.</p>
+
+    <h2>Who we share it with</h2>
+    <ul>
+      <li><strong>Yoco</strong> — payment processing (card/EFT data is handled by Yoco, not by us)</li>
+      <li><strong>Google Firebase</strong> — authentication, database, file storage</li>
+      <li><strong>Law enforcement</strong> — only when legally required</li>
+    </ul>
+
+    <h2>Security</h2>
+    <ul>
+      <li>all traffic is encrypted with HTTPS/TLS</li>
+      <li>data at rest is encrypted by Google Cloud</li>
+      <li>Firestore security rules restrict every user to their own data; payment fields
+          can only be written by our server</li>
+      <li>the phone does not store card data and Android cloud backup is disabled for the app</li>
+    </ul>
+
+    <h2>Retention</h2>
+    <p>Task and payment records are kept for 5 years for accounting and dispute resolution.
+    You can ask us to delete your account and personal data at any time; records we must keep
+    by law are retained.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>edit your profile in the app</li>
+      <li>request deletion by emailing the address below</li>
+      <li>disable location permission in Android settings (the app is less useful without it)</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The app is not intended for children under 18. We do not knowingly collect data from children.</p>
+
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:nabstertsr@gmail.com">nabstertsr@gmail.com</a></p>
+  </div>
+</main>
+</body>
+</html>
